@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Bands of polaritonic and metallic photonic crystals"
+type: software
+authors:
+  - family-names: "Alagappan"
+    given-names: "Gandhi"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Alagappan"
+      given-names: "G."
+    - family-names: "Deinaga"
+      given-names: "A."
+  title: "Optical Modes of Dispersive Periodic Nanostructure"
+  journal: "Progress in Electromagnetics Research B"
+  volume: 52
+  start: "1"
+  year: 2013
+  doi: "10.2528/PIERB13040903"
